@@ -19,8 +19,6 @@ Most study help explains things the way textbooks do: definitions, then formulas
 /plugin install engineering-study-coach --marketplace thestructurejunkie/engineering-study-coach
 ```
 
-**Or upload the file:** download [`engineering-study-coach.skill`](engineering-study-coach.skill), then in Claude go to **Plugins → Add → Upload plugin** and choose it.
-
 Then just ask Claude about your course.
 
 ---
