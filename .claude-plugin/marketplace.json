@@ -1,0 +1,18 @@
+{
+  "name": "structure-junkie",
+  "description": "Free Claude plugins by The Structure Junkie: study coaches and organisation tools.",
+  "owner": {
+    "name": "The Structure Junkie",
+    "email": "info@thestructurejunkie.com",
+    "url": "https://thestructurejunkie.com"
+  },
+  "plugins": [
+    {
+      "name": "engineering-study-coach",
+      "source": "./",
+      "description": "A visual, interactive study coach for engineering students, with a marine engineering reference pack.",
+      "category": "education",
+      "tags": ["education", "engineering", "study", "marine-engineering"]
+    }
+  ]
+}

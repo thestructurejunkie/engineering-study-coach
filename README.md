@@ -1,32 +1,111 @@
-# Engineering Study Coach (Claude skill)
+# Engineering Study Coach
 
-A free Claude skill that turns Claude into a study coach for engineering students, built for hands-on learners.
+**A free Claude plugin that turns Claude into a visual, hands-on study coach for engineering students.**
+Made by [The Structure Junkie](https://thestructurejunkie.com).
 
-## What it does
-- Explains every concept starting from a real machine (a wrench, an engine, a pump), then the theory, then the maths
-- Built for visual learners: diagrams of real systems, interactive visuals with sliders you can play with, step-through cycles, live graphs
-- Maps every concept to real engineering industries (marine, automotive, power, HVAC, aerospace and more) and to the jobs that use it
-- Includes a marine engineering reference pack: year 1 course map (based on MTU/NMCI Cork) and free trusted sources (MIT OpenCourseWare)
-- Shows one worked example, then lets you try, with hints before answers
-- Builds engineering maths up step by step
-- Sets up your study like a gym plan: fixed sessions, progressive overload, streaks
-- Plans exam prep backwards from your exam dates, with past papers
-- Helps with assignments and lab reports without writing your graded work for you
+Most study help explains things the way textbooks do: definitions, then formulas, then questions. This coach is built for the student who understands a pump the moment they see one, but switches off at a page of equations. It starts with the machine, lets the student play with it, and only then brings in the maths.
 
-## How to add it to Claude
-1. Download `engineering-study-coach.skill` from this page.
-2. Open Claude, go to **Plugins**, click **Add**, then **Upload plugin**, and choose the file.
-3. Ask Claude anything about your engineering course.
+---
 
-## Example
-> **You:** I don't get torque. Exam in 2 weeks.
+## Install
+
+**In the Claude app (desktop or web):**
+1. Go to **Plugins**, click **Add**, then **Add marketplace**.
+2. Enter: `thestructurejunkie/engineering-study-coach`
+3. Install **Engineering Study Coach** from the list.
+
+**In Claude Code:**
+```
+/plugin install engineering-study-coach --marketplace thestructurejunkie/engineering-study-coach
+```
+
+**Or upload the file:** download [`engineering-study-coach.skill`](engineering-study-coach.skill), then in Claude go to **Plugins → Add → Upload plugin** and choose it.
+
+Then just ask Claude about your course.
+
+---
+
+## The method: how it teaches
+
+Every topic follows the same pattern, so the student always knows what's coming:
+
+| Step | What happens | Why |
+|---|---|---|
+| 1. Real machine first | A diagram of the actual system: an engine, a pump, a hull | Visual learners anchor on something physical |
+| 2. The rule | One formula, with units, in plain words | Theory lands once there's a picture to hang it on |
+| 3. Play with it | An interactive visual with sliders and live readouts | Changing a number and watching the system react builds intuition |
+| 4. Worked example | One example, step by step | Shows the pattern before asking for it |
+| 5. Your turn | A similar problem, hints before answers | Learning happens in the doing |
+| 6. Explain it back | One sentence, as if briefing a crew member | Exposes gaps, builds confidence |
+| 7. Where it's used | A map linking the idea to real industries and jobs | Answers "why do I need this?" |
+| 8. The plan | Next sessions, streaks, exam countdown | Study is trained like the gym: little and often |
+
+It never writes graded work for the student. It coaches; the student does the work.
+
+---
+
+## Examples
+
+### 1. Mechanics: torque
+> **Student:** I don't get torque. Exam in 2 weeks.
 >
-> **Coach:** You're loosening a stuck wheel nut. Do you push near the nut or at the end of the wrench? ... Torque = force × distance (T = F × r, in Nm). Worked example: 200 N on a 0.4 m wrench = 80 Nm. Your turn: 300 Nm needed on a 0.5 m wrench. How much force?
+> **Coach:** You're loosening a stuck wheel nut. Do you push near the nut or at the end of the wrench? The end, obviously. That's torque: same push, longer lever, more turning force.
+> **T = F × r** (newton-metres).
+> Worked example: 200 N on a 0.4 m wrench = 80 Nm.
+> Your turn: a valve bolt needs 300 Nm and the wrench is 0.5 m. How much force?
+> *(Student multiplies by mistake.)* Close, but you know the torque and need the force, so turn it round: F = T ÷ r.
+> ✅ 600 N. Torque basics unlocked. Streak: 1.
+
+### 2. Thermodynamics: engine cooling water (interactive)
+> **Student:** What's Q = mcΔT actually for?
+>
+> **Coach:** *(Shows a diagram: cold water into a diesel engine, hot water out.)* It tells you how much heat the cooling water carries away.
+> *(Interactive visual: sliders for water flow and temperature rise, live readouts for heat removed and outlet temperature, and an "engineer on watch" panel that goes from Normal to Watch it to Alarm.)*
+> Drag the flow down. What happens to the outlet temperature? Why would the engineer on watch worry?
+
+### 3. Where it's used: industry map
+> **Coach:** The same formula runs through:
+> - **Marine:** engine jacket cooling
+> - **Automotive:** radiator sizing
+> - **Power plants:** condenser cooling
+> - **HVAC:** chilled water loops
+> - **Data centres:** server liquid cooling
+> - **Food and farming:** milk pasteurising
+>
+> *(Each one is clickable for a real-world example with real numbers.)*
+
+### 4. Naval architecture: ship stability
+> **Student:** Why does GM matter?
+>
+> **Coach:** *(Shows a cross-section of a ship heeling over, with K, B, G and M marked.)* G is where the weight acts, M is the point the buoyancy swings around. If M is above G, the ship pushes itself back upright.
+> **GM = KB + BM − KG**
+> *(Interactive: move a weight up the deck, or slacken a tank, and watch GM shrink and the righting arm weaken.)*
+> Practical check: you're transferring fuel between tanks on watch. Why does the deck officer need to know?
+
+### 5. Study plan, gym style
+> | Day | Session (45 min) |
+> |---|---|
+> | Mon | Torque basics and 5 problems |
+> | Wed | Torque on gears and shafts |
+> | Fri | Past-paper questions on torque |
+> | Next Mon | Review from memory, no notes |
+>
+> Streak: 3 🔥. Topics rated green, amber or red, with most time on red.
+
+---
+
+## What's inside
+- `skills/engineering-study-coach/SKILL.md`: the coaching method
+- `references/marine-engineering.md`: a marine engineering course map (based on the MTU/NMCI BEng in Cork, Ireland), year 1 subjects, sea year and Certificate of Competency path
+- `references/mit-ocw/`: study guides with key formulas and links to free MIT OpenCourseWare courses (thermodynamics, heat transfer, ship stability, propulsion)
 
 ## Make it match your own course
-Add your own lecture notes, module handbooks and textbooks to a **private Claude Project** and use this skill there. Your material stays private to you and keeps the coach accurate for your exact course. Don't add those to a public copy of this skill.
+Add your own lecture notes, module handbooks and textbooks to a **private Claude Project** and use the coach there. Your material stays private and the coach gets exact. Don't add them to a public copy of this plugin.
 
-## Credits and licences
-- **Skill method, visuals approach and course map:** made by [The Structure Junkie](https://thestructurejunkie.com). Free to use and adapt, with credit.
-- **`references/mit-ocw/`:** study guides based on MIT OpenCourseWare materials (https://ocw.mit.edu), shared under CC BY-NC-SA 4.0. Non-commercial use only, and adaptations must use the same licence. See the NOTICE file in that folder. MIT does not endorse this skill.
+## Credits and licence
+- Created by **The Structure Junkie**: the coaching method, visual and interactive approach, industry maps and course map.
+- `references/mit-ocw/` is based on MIT OpenCourseWare materials (https://ocw.mit.edu). MIT does not endorse this plugin.
 - Textbooks are named for reference only. No copyrighted textbook or university lecture content is included.
+- Licence: **CC BY-NC-SA 4.0**. Free to use, share and adapt for non-commercial purposes, with credit, under the same licence. See [LICENSE](LICENSE).
+
+Want a coach like this for your own subject, team or students? [The Structure Junkie](https://thestructurejunkie.com) builds custom Claude skills.
