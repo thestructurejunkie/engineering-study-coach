@@ -150,6 +150,7 @@ It then sends the right nudge: exam mode when exams are close, a "where have you
 - `references/marine-engineering.md`: a marine engineering course map (based on the MTU/NMCI BEng in Cork, Ireland), year 1 subjects, sea year and Certificate of Competency path
 - `references/resources.md`: creators, sites, tools, apps and professional bodies
 - `references/study-schedule.md`, `fuel-and-movement.md`, `prompt-library.md`
+- `templates/project-setup.md`: copy-paste set-up for your study Project
 - `commands/study-checkin.md` and `commands/study-schedule.md`
 - `references/mit-ocw/`: study guides with key formulas and links to free MIT OpenCourseWare courses (thermodynamics, heat transfer, ship stability, propulsion)
 
