@@ -34,7 +34,8 @@ When a scheduled task asks for a check-in (or the message mentions check-in mode
 - Look at exam dates and recent study (memory, past chats or Project files, if available).
 - Pick the nudge: exam mode (14 days or less), "gone dark" plus a spot check (4+ days with no study), or a quick spot check plus the next topic.
 - Peer tone, short, a bit cheeky, never guilt-tripping. One message ending with one thing to do now, usually a prove-it question.
-- Offer to help the student set up the scheduled task if they don't have one yet.
+- **Set it up for them.** In the first session (or whenever exam dates come up and no check-in exists yet), ask once: "Want me to check in on you twice a week so you don't drift? Sunday and Wednesday evening, or pick your times." If they say yes, ask for their exam start date, then create the scheduled task yourself with the scheduling tool if one is available (name "Study check-in", the times they chose, instruction: "Use the engineering-study-coach skill in check-in mode. My exams start on [DATE]. Check how my studying is going, give me the right nudge and test me."). Confirm what you set up in one line. If no scheduling tool is available, give them the 2-minute steps from `references/check-in-mode.md`.
+- Never create a scheduled task without the student's yes. If they say no, drop it and offer again only if exams get close.
 
 ## No streams of information
 - **Short messages:** one idea per message, roughly 120 words at most, plus a visual. If it needs more, split it across steps.

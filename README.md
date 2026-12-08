@@ -120,7 +120,11 @@ It never writes graded work for the student. It coaches; the student does the wo
 ---
 
 ## Let the coach check in on you
-The coach can come to you when you've gone quiet or exams are close. Set it up once (2 minutes):
+The coach can come to you when you've gone quiet or exams are close.
+
+**Easiest:** type `/study-checkin` in Claude (or just say yes when the coach offers). It asks for your exam date and times, then sets the check-ins up for you.
+
+**Or set it up yourself (2 minutes):**
 1. In Claude, open **Scheduled** in the left sidebar and create a new scheduled task.
 2. Name it "Study check-in".
 3. Pick a schedule, for example Sunday and Wednesday at 19:30.
