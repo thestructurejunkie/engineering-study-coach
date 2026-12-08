@@ -59,7 +59,14 @@ It never writes graded work for the student. It coaches; the student does the wo
 Water, phone away, a 45/10 focus timer, tap-ready focus music (Deep Focus, lofi, Brain Food, video game soundtracks, brown noise), then today's mission in one line. One message, then straight into it. Say "skip" to skip.
 
 ### Labs, projects and a tidy study space
-Lab briefs before, help with results after, project milestones with dates, and a suggested set-up: one pinned Project for the course with timetable, exam dates and lab sheets, and one chat per job ("Thermo - gas laws", "Lab - heat exchanger").
+Lab briefs before, help with results after, project milestones with dates, technical drawing checks (projection, views, dimensions, line types, title block), and a suggested set-up: one pinned Project per year (for example "MTU Marine Eng - Year 1") with timetable, exam dates and lab sheets, and one chat per job ("Thermo - gas laws", "Lab - heat exchanger", "Drawing - pump bracket").
+
+### Everything in one place, so you don't drift off to YouTube
+- **Resources shown in the chat:** real photos, diagrams and the key idea from the best sources, with at most one link per lesson, each with a mission ("watch 4 minutes, come back and tell me where the heat goes").
+- **Curated resource pack:** the best YouTube engineers (The Efficient Engineer, Lesics, Animagraffs, Practical Engineering, Chief MAKOi and more), reference sites, free tools (Desmos, Falstad, Onshape, Anki) and professional bodies (IMarEST, Engineers Ireland).
+- **Study schedule:** type `/study-schedule` and it builds your week around lectures and labs as a visual grid, with a mission in every block, ready for your calendar.
+- **Fuel, sleep and movement:** short, practical reminders that keep the engine running. No diet talk.
+- **Prompt library:** copy-ready prompts for understanding, testing, study materials, labs, drawings and planning.
 
 ### Built-in study strategy
 - **Curriculum + past papers:** maps every topic in the module, analyses the student's past papers for how often each topic comes up and how many marks it carries, and shows it as a heatmap. Study time goes where the marks are.
@@ -140,6 +147,9 @@ It then sends the right nudge: exam mode when exams are close, a "where have you
 ## What's inside
 - `skills/engineering-study-coach/SKILL.md`: the coaching method
 - `references/marine-engineering.md`: a marine engineering course map (based on the MTU/NMCI BEng in Cork, Ireland), year 1 subjects, sea year and Certificate of Competency path
+- `references/resources.md`: creators, sites, tools, apps and professional bodies
+- `references/study-schedule.md`, `fuel-and-movement.md`, `prompt-library.md`
+- `commands/study-checkin.md` and `commands/study-schedule.md`
 - `references/mit-ocw/`: study guides with key formulas and links to free MIT OpenCourseWare courses (thermodynamics, heat transfer, ship stability, propulsion)
 
 ## Make it match your own course
