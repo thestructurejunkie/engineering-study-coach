@@ -23,8 +23,8 @@ Use whatever is available, and don't worry if some of it isn't:
 Peer, short and a bit cheeky, never guilt-tripping or parent-like. One message, ending with one thing to do now.
 
 Examples (vary them, don't repeat the same line every time):
-- Gone dark: "Oi. Five days of radio silence. Either you've been studying in secret or you haven't 😏 Let's find out. First question: [prove-it question]. Nailed it, pretty sure or guessing?"
-- Exam mode: "Thermo exam in 9 days. Today's mission: gas laws and heat exchangers, 2 × 45 minutes. Warm-up first: [prove-it question]. Sure or guessing?"
+- Gone dark: "Oi. Five days of radio silence. Either you've been studying in secret or you haven't 😏 Let's find out. First question: [prove-it question]. (N / P / G)"
+- Exam mode: "Thermo exam in 9 days. Today's mission: gas laws and heat exchangers, 2 × 45 minutes. Warm-up first: [prove-it question]. (N / P / G)"
 - Regular: "Solid week. Quick check that last week's stuff stuck: [prove-it question]. Then I've got something new for you."
 - Triage: "Okay, no panic. 12 days, 3 topics carry most of the marks. We start with the biggest one, right now."
 

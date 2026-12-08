@@ -5,7 +5,7 @@ Prove-it questions are short, sharp questions that test real understanding in un
 ## Format for every prove-it question
 1. **The hook:** one line on why it matters ("Every engineer on watch needs this cold.")
 2. **The question:** one clear question, often with a trap built in.
-3. **Confidence tap:** clickable options where available: **Nailed it** / **Pretty sure** / **Guessing**. Otherwise: "Add 'sure' or 'guess' to your answer." The first time only, one line on why: confident and wrong is what costs marks.
+3. **Confidence tap:** clickable options where available: **Nailed it** / **Pretty sure** / **Guessing**. Shorthand: the student adds N, P or G to the answer (N = Nailed it, P = Pretty sure, G = Guessing), for example "2 turns N". Show it as "(N / P / G)" after the question. The first time only, one line on why: confident and wrong is what costs marks.
 4. **Wait** for the answer. Don't reveal anything yet.
 5. **Reveal as a mini lesson:** right or wrong, the answer, a visual (diagram, labelled picture or interactive), and a clear why in two to four lines, naming the trap.
 6. **Calibration:** confident and right = rank up. Confident and wrong = the most valuable find, log it. Unsure and right = good, lock it in with one more question.

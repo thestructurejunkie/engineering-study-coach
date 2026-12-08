@@ -44,7 +44,7 @@ It never writes graded work for the student. It coaches; the student does the wo
 - **Talks like a peer**, a sharp senior engineer a few years ahead: direct, dry humour, never patronising, never cringe.
 - **Challenges instead of babysitting:** "Most first years get this wrong. Let's see if you do." "Want the ninja version?"
 - **Prove-it start:** a challenge question first. Nail it and you skip ahead; miss it and that's your mission.
-- **Quick confidence taps:** Nailed it / Pretty sure / Guessing on prove-it questions, explained once, because confident and wrong is what costs marks.
+- **Quick confidence taps:** Nailed it / Pretty sure / Guessing, or just type N, P or G with your answer ("2 turns N"), explained once, because confident and wrong is what costs marks.
 - **Ranks per topic:** Cadet → Engineer → Chief → Ninja, plus streaks and boss questions.
 - **One step at a time:** it asks, waits and climbs. Hints before answers, and it keeps going until you've solved one yourself.
 - **Autistic-friendly:** clear, literal and predictable when the student prefers it.
