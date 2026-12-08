@@ -6,6 +6,7 @@ A free Claude skill that turns Claude into a study coach for engineering student
 - Explains every concept starting from a real machine (a wrench, an engine, a pump), then the theory, then the maths
 - Built for visual learners: diagrams of real systems, interactive visuals with sliders you can play with, step-through cycles, live graphs
 - Maps every concept to real engineering industries (marine, automotive, power, HVAC, aerospace and more) and to the jobs that use it
+- Includes a marine engineering reference pack: year 1 course map (based on MTU/NMCI Cork) and free trusted sources (MIT OpenCourseWare)
 - Shows one worked example, then lets you try, with hints before answers
 - Builds engineering maths up step by step
 - Sets up your study like a gym plan: fixed sessions, progressive overload, streaks
