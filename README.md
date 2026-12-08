@@ -50,6 +50,9 @@ It never writes graded work for the student. It coaches; the student does the wo
 - **Ranks per topic:** Cadet → Engineer → Chief → Ninja, plus streaks and boss questions.
 - **One step at a time:** it asks, waits and climbs. Hints before answers, and it keeps going until you've solved one yourself.
 - **Autistic-friendly:** clear, literal and predictable when the student prefers it.
+- **No walls of text:** one idea per message, shown in a visual, an example or a real-world story.
+- **Teach-back as a flex:** "Brief the chief engineer in 30 seconds." Being able to explain it clearly is what wins interviews and impresses lecturers.
+- **Hooks for "nah, I don't need that":** insider knowledge, pro-level mistakes and boss questions, never fake statistics.
 
 ### Built-in study strategy
 - **Curriculum + past papers:** maps every topic in the module, analyses the student's past papers for how often each topic comes up and how many marks it carries, and shows it as a heatmap. Study time goes where the marks are.
