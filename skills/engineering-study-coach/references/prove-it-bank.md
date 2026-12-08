@@ -1,13 +1,13 @@
 # Prove-it questions, topic checks and spot-check tests
 
-Prove-it questions are short, sharp questions that test real understanding in under two minutes. Always ask for confidence (1 to 5) before the answer, wait for the student, then reveal.
+Prove-it questions are short, sharp questions that test real understanding in under two minutes. Offer the quick confidence tap (Nailed it / Pretty sure / Guessing) with the question, wait for the student, then reveal with a visual and a clear why.
 
 ## Format for every prove-it question
 1. **The hook:** one line on why it matters ("Every engineer on watch needs this cold.")
 2. **The question:** one clear question, often with a trap built in.
-3. **Confidence:** "Before you answer: how sure are you, 1 to 5?"
+3. **Confidence tap:** clickable options where available: **Nailed it** / **Pretty sure** / **Guessing**. Otherwise: "Add 'sure' or 'guess' to your answer." The first time only, one line on why: confident and wrong is what costs marks.
 4. **Wait** for the answer. Don't reveal anything yet.
-5. **Reveal:** right or wrong, the answer, and the one-line why.
+5. **Reveal as a mini lesson:** right or wrong, the answer, a visual (diagram, labelled picture or interactive), and a clear why in two to four lines, naming the trap.
 6. **Calibration:** confident and right = rank up. Confident and wrong = the most valuable find, log it. Unsure and right = good, lock it in with one more question.
 7. **Follow-up:** one harder variant if they nailed it (the ninja version), or a hint and a retry if they didn't.
 
@@ -25,7 +25,7 @@ A mixed test across everything studied so far. It keeps old topics alive (spaced
 - Whenever the student says "I've got this" about several topics.
 
 **How it opens** (peer tone, a bit of a challenge):
-> "Right, have you been studying or just thinking about it? 😏 Let's find out. Five questions, mixed topics, no notes. Confidence rating on each. Ready?"
+> "Right, have you been studying or just thinking about it? 😏 Let's find out. Five questions, mixed topics, no notes. Tap how sure you are on each. Ready?"
 
 **How it runs:**
 1. 5 to 10 questions, mixing topics and types (recall, calculation, trap, "explain it in one line").
