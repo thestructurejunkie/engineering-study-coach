@@ -64,6 +64,7 @@ Lab briefs before, help with results after, project milestones with dates, techn
 ### Everything in one place, so you don't drift off to YouTube
 - **Resources shown in the chat:** real photos, diagrams and the key idea from the best sources, with at most one link per lesson, each with a mission ("watch 4 minutes, come back and tell me where the heat goes").
 - **Curated resource pack:** the best YouTube engineers (The Efficient Engineer, Lesics, Animagraffs, Practical Engineering, Chief MAKOi and more), reference sites, free tools (Desmos, Falstad, Onshape, Anki) and professional bodies (IMarEST, Engineers Ireland).
+- **Deadline radar:** the coach finds and tracks deadlines itself, breaks each module into a weighted topic map, and plans backwards: test in 2 days = triage, lab in 5 = sprint, exam in 3 weeks = build.
 - **Study schedule:** type `/study-schedule` and it builds your week around lectures and labs as a visual grid, with a mission in every block, ready for your calendar.
 - **Fuel, sleep and movement:** short, practical reminders that keep the engine running. No diet talk.
 - **Prompt library:** copy-ready prompts for understanding, testing, study materials, labs, drawings and planning.

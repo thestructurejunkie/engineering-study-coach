@@ -38,3 +38,7 @@ Continue as a normal session: wait for each answer, reveal, calibrate, update ra
 4. Paste this as the instruction, with your own exam date:
    > Use the engineering-study-coach skill in check-in mode. My exams start on [DATE]. Check how my studying is going, give me the right nudge and test me.
 5. If you'd rather get it by email than as a notification, turn that on in the task's settings, if available.
+
+
+## Radar in every check-in
+End each check-in with the one-line radar check (anything due in the next 3 weeks?) and re-plan with the horizon playbook in `study-schedule.md` if anything new appears.
