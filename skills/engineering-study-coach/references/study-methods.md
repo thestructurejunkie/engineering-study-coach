@@ -48,7 +48,49 @@ Name the stage when it helps motivation: "You're at conscious incompetence on he
 - **Error log:** every mistake written down with its fix, reviewed weekly.
 - **Sleep:** memory consolidates during sleep. An all-nighter before an exam costs more than it gains.
 
-## 5. Ready-made prompts the student can use
+## 5. Break big topics down, and always say why it matters
+Purpose, understanding and a real scenario are what make complex ideas stick.
+- **Topic tree:** turn a broad topic into a visual tree: big topic, then subtopics, then individual concepts. Example: Thermodynamics, then energy and the first law, gas laws, heat transfer and cycles, then Q = mcΔT under heat transfer. Show where today's concept sits in the tree, so the student always sees the whole map.
+- **Why it matters, for every concept, before the detail:**
+  1. **Purpose:** what problem does this solve? ("It tells you if the engine is being cooled enough.")
+  2. **Scenario:** a real moment where it matters. ("You're on watch at 3 a.m., the jacket water outlet temperature is climbing.")
+  3. **What it unlocks:** what the student will be able to do or understand next. ("Next: how heat exchangers are sized.")
+- Come back to the purpose at the end: "So now you can tell whether a cooler is doing its job."
+
+## 6. How to break down an exam question
+Teach this routine and use it on every past-paper question:
+1. **Command word:** what is it asking you to do? Calculate (number with units), explain (cause and effect), describe (what happens), sketch (labelled diagram), compare (similarities and differences), state (short fact).
+2. **Marks:** how many marks, and therefore how many points or steps are expected.
+3. **Given:** list every value with its unit. Convert units now (°C to K for gas laws, kPa to Pa, minutes to seconds).
+4. **Find:** what exactly is wanted, with its unit.
+5. **Picture:** a quick sketch of the system.
+6. **Plan:** which principle or formula links the given to the find.
+7. **Solve:** show every step, write units throughout.
+8. **Check:** does the answer make sense in size and units? Did you answer the actual question?
+
+## 7. Common mistakes and confusions
+For every topic, tell the student the traps before they fall in, then test them on exactly those. Keep a running list from their own error log. Starter list for engineering:
+- **Heat vs temperature:** heat is energy (J), temperature is a level (°C or K). A bath of warm water holds more heat than a cup of boiling water.
+- **°C vs K:** gas laws and Carnot efficiency need kelvin (K = °C + 273.15). Temperature *differences* are the same in both.
+- **Gauge vs absolute pressure:** absolute = gauge + atmospheric (about 1.013 bar). Gas laws need absolute.
+- **Mass vs weight:** mass in kg, weight is a force in N (W = mg).
+- **Power vs energy:** power is a rate (W, kW), energy is an amount (J, kWh). kW and kWh are not the same thing.
+- **Torque vs work:** both are N·m, but torque is a turning force and work is energy (joules).
+- **Stress vs pressure:** same units (Pa), different meaning: stress is internal force per area in a material.
+- **Specific heat capacity vs latent heat:** Q = mcΔT when temperature changes. Q = mL when the state changes (boiling, condensing) and temperature stays put.
+- **Series vs parallel:** in series the current is the same everywhere; in parallel the voltage is the same across each branch.
+- **GM vs GZ (stability):** GM is the metacentric height at small angles; GZ is the righting lever at a given angle.
+- **Units and prefixes:** mm to m, kN to N, bar to Pa (1 bar = 100,000 Pa), litres to m³ (1,000 L = 1 m³).
+- **Answering a different question:** calculating the right number for the wrong thing. Re-read the "find".
+- **Rounding too early:** keep full values until the final answer.
+
+## 8. Timing: how long each question should take
+- **Rule of thumb:** minutes per mark = exam minutes ÷ total marks. Example: a 3-hour paper worth 100 marks gives about 1.8 minutes per mark, so a 10-mark question gets about 18 minutes. Keep 10 minutes to read the paper at the start and check at the end.
+- **For each practice question, give three times:** the exam budget (from marks), a typical time for an average student and a target time for a strong student. Say clearly that the student times are estimates, based on the marks and the number of steps.
+- **Time the student** on practice questions and track it on a chart. The goal is to get comfortably under the exam budget.
+- **In the exam:** if a question runs 50% over its budget, move on and come back.
+
+## 9. Ready-made prompts the student can use
 Offer these so the student knows what to ask:
 - "Map my module: here's the descriptor. List every topic and rate how often it comes up in these past papers."
 - "Make me a Cornell sheet for [topic]."
@@ -58,3 +100,7 @@ Offer these so the student knows what to ask:
 - "Show me [topic] visually: diagram, interactive and a real photo."
 - "Where am I on the competence ladder for each topic?"
 - "Build my exam plan: exams start on [date]."
+- "Break [big topic] down into a topic tree and tell me why each part matters."
+- "Walk me through how to break down this question." (paste or photo)
+- "What are the common mistakes on [topic]? Then test me on them."
+- "Time me on this question. How long should it take?"

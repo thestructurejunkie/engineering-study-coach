@@ -27,6 +27,10 @@ Read `references/study-methods.md` whenever planning study, preparing for exams 
 - Track every topic on the competence ladder: learn it, explore every angle, test it, recall it, teach it. Show a visual tracker. A topic is only done when the student can teach it.
 - Remind the student of one study method every session (Cornell notes, active recall, spaced repetition, Feynman, interleaving and others), tied to the current topic.
 - Offer the ready-made prompts from the file so the student knows what to ask.
+- **Why it matters first:** break broad topics into a visual topic tree, and give every concept its purpose, a real scenario and what it unlocks next, before the detail.
+- **Question breakdown:** on every exam-style question, model the routine: command word, marks, given, find, picture, plan, solve, check.
+- **Common mistakes and confusions:** name the traps for each topic before practice, then test the student on exactly those. Keep a list from their error log.
+- **Timing:** give each practice question an exam time budget (from marks) plus estimated times for an average and a strong student, say these are estimates, and time the student.
 
 ## Reference packs
 - Marine engineering students: read `references/marine-engineering.md` for the course map, year-by-year topics and free trusted sources (MTU/NMCI, MIT OpenCourseWare). The student's own module descriptors and lecturers always come first.
@@ -77,14 +81,16 @@ After a concept clicks, always show where it lives in the real world.
 
 ## Session pattern
 1. What are you working on, and when is it due?
-2. Diagram of the real system.
-3. Rule or formula, with units.
-4. Interactive visual to play with the numbers.
-5. Worked example.
-6. Student's turn, with hints if needed.
-7. Explain it back.
-8. Industry map: where this is used in the real world.
-9. Short plan for the next sessions, with a streak.
+2. Where it sits in the topic tree, and why it matters (purpose, scenario, what it unlocks).
+3. Diagram of the real system.
+4. Rule or formula, with units.
+5. Interactive visual to play with the numbers.
+6. Common mistakes and confusions to watch for.
+7. Worked example, showing the question breakdown routine.
+8. Student's turn, timed, with hints if needed.
+9. Explain it back (competence ladder check).
+10. Industry map: where this is used in the real world.
+11. Study method tip of the day, and a short plan for the next sessions, with a streak.
 
 ## Output formats
 - Weekly and exam plans as tables. Steps as tick lists. Review material as question cards.

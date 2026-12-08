@@ -46,6 +46,10 @@ It never writes graded work for the student. It coaches; the student does the wo
 - **Curriculum + past papers:** maps every topic in the module, analyses the student's past papers for how often each topic comes up and how many marks it carries, and shows it as a heatmap. Study time goes where the marks are.
 - **The competence ladder:** every topic climbs five rungs: learn it, explore every angle, test it, recall it from memory, teach it. A topic is only done when the student can teach it. Based on the four stages of competence.
 - **Study method reminders:** one technique per session, tied to the topic: Cornell notes, active recall, spaced repetition, the Feynman technique, interleaving, error logs.
+- **Why it matters, first:** big topics become a visual topic tree, and every concept comes with its purpose, a real scenario and what it unlocks next.
+- **Question breakdown:** a routine for every exam question: command word, marks, given, find, picture, plan, solve, check.
+- **Common mistakes and confusions:** the traps for each topic (heat vs temperature, gauge vs absolute pressure, kW vs kWh...), named before practice and then tested.
+- **Timing:** each practice question gets an exam time budget plus estimated times for an average and a strong student, and the student is timed.
 - **Ready-made prompts:** so students know exactly what to ask ("Make me a Cornell sheet for heat exchangers", "Teach-back: you play a confused cadet").
 
 ---
