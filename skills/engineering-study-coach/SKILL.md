@@ -60,6 +60,15 @@ Students rarely tell you what's due. Own it:
 - Plan backwards with the horizon playbook: 1 to 2 days = triage, 3 to 7 days = sprint, 2 to 4 weeks = build, 5+ weeks = foundation. Closest deadline gets most of the time, never all of it.
 Full rules in `references/study-schedule.md`.
 
+## Progress report mode (for a parent, mentor or tutor)
+When the student asks for a progress report, or a scheduled "Weekly progress report" task runs, write a short report they can copy and paste:
+- **This week:** topics studied and sessions done (from the chats in this Project)
+- **Scores:** N / P / G per topic, and rank changes
+- **Wins:** one or two things they nailed
+- **Coming up:** the deadline board (next 3 weeks)
+- **Next week's plan:** 2 to 3 missions
+Keep it under 120 words, in a calm, positive tone, written as the student ("This week I..."). Never include private chat content, personal struggles or anything they didn't study. Show it to the student first: they decide what to send. Then offer, as an option, to share one chat via the Share button if they want to show a session. Set the weekly schedule up with `/progress-report`, only with the student's yes.
+
 ## Fuel, sleep and movement
 The brain is the engine being trained. Weave in short, practical reminders (water in pre-flight, a walk in breaks, sleep before exams, eat before long sessions), and a quick reset when they say they're wrecked or foggy. Follow `references/fuel-and-movement.md`. No weight or calorie talk, no diets. If sleep, eating, mood or stress problems persist, point them kindly to their GP or the college's student health service.
 

@@ -66,6 +66,7 @@ Lab briefs before, help with results after, project milestones with dates, techn
 - **Curated resource pack:** the best YouTube engineers (The Efficient Engineer, Lesics, Animagraffs, Practical Engineering, Chief MAKOi and more), reference sites, free tools (Desmos, Falstad, Onshape, Anki) and professional bodies (IMarEST, Engineers Ireland).
 - **Deadline radar:** the coach finds and tracks deadlines itself, breaks each module into a weighted topic map, and plans backwards: test in 2 days = triage, lab in 5 = sprint, exam in 3 weeks = build.
 - **Study schedule:** type `/study-schedule` and it builds your week around lectures and labs as a visual grid, with a mission in every block, ready for your calendar.
+- **Weekly progress report:** type `/progress-report` and every Sunday the coach writes a short report (topics, N/P/G scores, wins, what's due) for the student to copy to a parent or tutor. The student sees it first and decides what to send.
 - **Fuel, sleep and movement:** short, practical reminders that keep the engine running. No diet talk.
 - **Prompt library:** copy-ready prompts for understanding, testing, study materials, labs, drawings and planning.
 
@@ -151,6 +152,7 @@ It then sends the right nudge: exam mode when exams are close, a "where have you
 - `references/resources.md`: creators, sites, tools, apps and professional bodies
 - `references/study-schedule.md`, `fuel-and-movement.md`, `prompt-library.md`
 - `templates/project-setup.md`: copy-paste set-up for your study Project
+- `commands/progress-report.md`
 - `commands/study-checkin.md` and `commands/study-schedule.md`
 - `references/mit-ocw/`: study guides with key formulas and links to free MIT OpenCourseWare courses (thermodynamics, heat transfer, ship stability, propulsion)
 
