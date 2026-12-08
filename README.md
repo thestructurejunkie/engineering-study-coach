@@ -119,6 +119,16 @@ It never writes graded work for the student. It coaches; the student does the wo
 
 ---
 
+## Let the coach check in on you
+The coach can come to you when you've gone quiet or exams are close. Set it up once (2 minutes):
+1. In Claude, open **Scheduled** in the left sidebar and create a new scheduled task.
+2. Name it "Study check-in".
+3. Pick a schedule, for example Sunday and Wednesday at 19:30.
+4. Paste this as the instruction, with your own exam date:
+   > Use the engineering-study-coach skill in check-in mode. My exams start on [DATE]. Check how my studying is going, give me the right nudge and test me.
+
+It then sends the right nudge: exam mode when exams are close, a "where have you been?" spot check after a quiet spell, or a quick test and the next topic when you're on track.
+
 ## What's inside
 - `skills/engineering-study-coach/SKILL.md`: the coaching method
 - `references/marine-engineering.md`: a marine engineering course map (based on the MTU/NMCI BEng in Cork, Ireland), year 1 subjects, sea year and Certificate of Competency path
