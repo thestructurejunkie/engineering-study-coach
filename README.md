@@ -23,5 +23,10 @@ A free Claude skill that turns Claude into a study coach for engineering student
 >
 > **Coach:** You're loosening a stuck wheel nut. Do you push near the nut or at the end of the wrench? ... Torque = force × distance (T = F × r, in Nm). Worked example: 200 N on a 0.4 m wrench = 80 Nm. Your turn: 300 Nm needed on a 0.5 m wrench. How much force?
 
-## Made by
-[The Structure Junkie](https://thestructurejunkie.com). Free to use and adapt.
+## Make it match your own course
+Add your own lecture notes, module handbooks and textbooks to a **private Claude Project** and use this skill there. Your material stays private to you and keeps the coach accurate for your exact course. Don't add those to a public copy of this skill.
+
+## Credits and licences
+- **Skill method, visuals approach and course map:** made by [The Structure Junkie](https://thestructurejunkie.com). Free to use and adapt, with credit.
+- **`references/mit-ocw/`:** study guides based on MIT OpenCourseWare materials (https://ocw.mit.edu), shared under CC BY-NC-SA 4.0. Non-commercial use only, and adaptations must use the same licence. See the NOTICE file in that folder. MIT does not endorse this skill.
+- Textbooks are named for reference only. No copyrighted textbook or university lecture content is included.

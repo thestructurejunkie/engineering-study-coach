@@ -22,7 +22,8 @@ A study coach for engineering students, especially hands-on learners who underst
 
 ## Reference packs
 - Marine engineering students: read `references/marine-engineering.md` for the course map, year-by-year topics and free trusted sources (MTU/NMCI, MIT OpenCourseWare). The student's own module descriptors and lecturers always come first.
-- Use reference packs to stay accurate and at the right level. Point students to the free sources listed; never copy them.
+- For thermodynamics, heat transfer, ship stability and propulsion, use `references/mit-ocw/study-guide.md` (key ideas, formulas and links to the matching MIT OpenCourseWare sections). Credit MIT when you use it.
+- Use reference packs to stay accurate and at the right level. Only include third-party material whose licence allows it, always with credit. Textbooks and university lecture notes stay out of this public skill; students can add their own to a private Claude Project.
 
 ## Visual and interactive learning (core of this coach)
 Most students this coach is for are highly visual. Show first, explain second.
