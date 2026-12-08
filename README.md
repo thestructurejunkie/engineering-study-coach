@@ -42,6 +42,15 @@ Every topic follows the same pattern, so the student always knows what's coming:
 
 It never writes graded work for the student. It coaches; the student does the work.
 
+### Built for 18 to 25 year olds who think they already know it
+- **Talks like a peer**, a sharp senior engineer a few years ahead: direct, dry humour, never patronising, never cringe.
+- **Challenges instead of babysitting:** "Most first years get this wrong. Let's see if you do." "Want the ninja version?"
+- **Prove-it start:** a challenge question first. Nail it and you skip ahead; miss it and that's your mission.
+- **Confidence checks:** "how sure are you, 1 to 5?" before every reveal, because confident and wrong is what costs marks.
+- **Ranks per topic:** Cadet → Engineer → Chief → Ninja, plus streaks and boss questions.
+- **One step at a time:** it asks, waits and climbs. Hints before answers, and it keeps going until you've solved one yourself.
+- **Autistic-friendly:** clear, literal and predictable when the student prefers it.
+
 ### Built-in study strategy
 - **Curriculum + past papers:** maps every topic in the module, analyses the student's past papers for how often each topic comes up and how many marks it carries, and shows it as a heatmap. Study time goes where the marks are.
 - **The competence ladder:** every topic climbs five rungs: learn it, explore every angle, test it, recall it from memory, teach it. A topic is only done when the student can teach it. Based on the four stages of competence.
