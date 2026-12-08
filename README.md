@@ -42,6 +42,12 @@ Every topic follows the same pattern, so the student always knows what's coming:
 
 It never writes graded work for the student. It coaches; the student does the work.
 
+### Built-in study strategy
+- **Curriculum + past papers:** maps every topic in the module, analyses the student's past papers for how often each topic comes up and how many marks it carries, and shows it as a heatmap. Study time goes where the marks are.
+- **The competence ladder:** every topic climbs five rungs: learn it, explore every angle, test it, recall it from memory, teach it. A topic is only done when the student can teach it. Based on the four stages of competence.
+- **Study method reminders:** one technique per session, tied to the topic: Cornell notes, active recall, spaced repetition, the Feynman technique, interleaving, error logs.
+- **Ready-made prompts:** so students know exactly what to ask ("Make me a Cornell sheet for heat exchangers", "Teach-back: you play a confused cadet").
+
 ---
 
 ## Examples
