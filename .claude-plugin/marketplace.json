@@ -10,9 +10,18 @@
     {
       "name": "engineering-study-coach",
       "source": "./",
-      "description": "A visual, interactive study coach for engineering students, with a marine engineering reference pack.",
+      "description": "A study coach for engineering students who struggle with being lectured, not with engineering. Starts with the machine, not the textbook. Includes a marine engineering reference pack.",
       "category": "education",
-      "tags": ["education", "engineering", "study", "marine-engineering"]
+      "tags": [
+        "education",
+        "engineering",
+        "study-coach",
+        "ai-tutor",
+        "marine-engineering",
+        "exam-prep",
+        "visual-learning",
+        "neurodivergent"
+      ]
     }
   ]
 }

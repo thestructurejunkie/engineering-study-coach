@@ -1,9 +1,57 @@
 # Engineering Study Coach
 
-**A free Claude plugin that turns Claude into a visual, hands-on study coach for engineering students.**
-Made by [The Structure Junkie](https://thestructurejunkie.com).
+### Most engineering students who struggle aren't bad at engineering. They're bad at being lectured.
 
-Most study help explains things the way textbooks do: definitions, then formulas, then questions. This coach is built for the student who understands a pump the moment they see one, but switches off at a page of equations. It starts with the machine, lets the student play with it, and only then brings in the maths.
+**A free Claude coach that starts with the machine, not the textbook.** Built for hands-on, visual students who understand a pump the second they see one, switch off at a page of equations, hate being told how to study, and never see the deadline coming until it's tomorrow.
+
+Made by [The Structure Junkie](https://thestructurejunkie.com). Free. Works in the Claude app and Claude Code.
+
+---
+
+## Why it works when tutoring didn't
+
+**It doesn't explain. It makes you prove it.**
+Every topic opens with a challenge question. Nail it and you skip ahead. Miss it and that's your mission. No lectures, no walls of text, one step at a time.
+
+**It doesn't wait for you to get organised. It does the organising.**
+It finds your deadlines, maps every module by where the marks are, builds your week, and checks in when you've gone quiet. The structure is the coach's job, not yours.
+
+**It doesn't do your thinking. It makes you better at it.**
+It never writes graded work. You solve it, you explain it back, you earn the rank. The goal is a competent engineer, not someone who can prompt their way through an exam.
+
+---
+
+## What it can do
+
+**Understand any topic**
+- Real-machine diagrams first, then the formula, then interactive visuals with sliders and live readouts
+- Mechanics, thermodynamics, fluid mechanics, heat transfer, materials, electrical, ship stability and propulsion
+- Engineering maths tied to real use: algebra, trigonometry, calculus
+- Industry maps: where every concept shows up in marine, automotive, power, HVAC, aerospace and renewables
+
+**Practise like it counts**
+- Prove-it questions with built-in traps and a one-letter confidence check (N / P / G)
+- Spot-check tests, boss questions and ranks: Cadet, Engineer, Chief, Ninja
+- Past-paper analysis: which topics come up, how many marks, shown as a heatmap
+- Exam question routine, timing per question, and the common mistakes named before you make them
+
+**Plan without planning**
+- Deadline radar and weighted topic maps for every module
+- `/study-schedule`: your week built around lectures and labs, ready for your calendar
+- `/study-checkin`: the coach checks in twice a week so you don't drift
+- `/progress-report`: a short weekly report the student can send to a parent or tutor
+
+**Labs, drawings and the real world**
+- Lab briefs before, results and report structure after
+- Technical drawing checks: projection, views, dimensions, line types, title block
+- Study methods that actually work: active recall, spaced repetition, Feynman technique, Cornell notes
+
+**Built for how you actually learn**
+- Neurodivergent-friendly: clear, literal and predictable on request, one idea per message
+- Talks like a sharp senior engineer, not a teacher
+- Pre-flight focus routine: water, phone away, 45/10 timer, focus music
+
+Includes a full marine engineering reference pack and study guides based on free MIT OpenCourseWare courses.
 
 ---
 

@@ -1,8 +1,8 @@
 {
   "name": "engineering-study-coach",
   "displayName": "Engineering Study Coach",
-  "version": "2.14.1",
-  "description": "A visual, interactive study coach for engineering students: real-machine diagrams, interactive visuals, industry maps, gym-style study plans and exam prep. Includes a marine engineering reference pack.",
+  "version": "2.14.2",
+  "description": "A study coach for engineering students who struggle with being lectured, not with engineering. Starts with the machine, not the textbook: real-machine diagrams, interactive visuals, prove-it questions, deadline radar, study schedules, past-paper analysis and exam prep. Never does the thinking for you. Includes a marine engineering reference pack.",
   "author": {
     "name": "The Structure Junkie",
     "email": "info@thestructurejunkie.com",
@@ -13,10 +13,21 @@
   "keywords": [
     "education",
     "engineering",
+    "engineering-students",
     "study",
+    "study-coach",
+    "ai-tutor",
     "marine-engineering",
+    "mechanical-engineering",
+    "thermodynamics",
+    "engineering-maths",
     "visual-learning",
-    "exam-prep"
+    "exam-prep",
+    "past-papers",
+    "study-planner",
+    "active-recall",
+    "spaced-repetition",
+    "neurodivergent"
   ],
   "license": "CC-BY-NC-SA-4.0",
   "icon": "./.claude-plugin/icon.png",
