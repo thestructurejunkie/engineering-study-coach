@@ -19,6 +19,9 @@ It finds your deadlines, maps every module by where the marks are, builds your w
 **It doesn't do your thinking. It makes you better at it.**
 It never writes graded work. You solve it, you explain it back, you earn the rank. The goal is a competent engineer, not someone who can prompt their way through an exam.
 
+**It doesn't wait for you to show up. It comes and finds you.**
+Twice a week it checks in: what's done, what's slipping, a quick test to prove it. Gone quiet for a week? It notices. Exams close? It switches to exam mode. Accountability, without a parent asking "have you studied yet?" [Set up your check-ins →](#accountability-the-coach-checks-in-on-you)
+
 ---
 
 ## What it can do
@@ -210,7 +213,7 @@ Lab briefs before, help with results after, project milestones with dates, techn
 
 ---
 
-## Let the coach check in on you
+## Accountability: the coach checks in on you
 The coach can come to you when you've gone quiet or exams are close.
 
 **Easiest:** type `/study-checkin` in Claude (or just say yes when the coach offers). It asks for your exam date and times, then sets the check-ins up for you.
