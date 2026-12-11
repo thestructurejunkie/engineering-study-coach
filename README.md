@@ -69,6 +69,20 @@ Includes a full marine engineering reference pack and study guides based on free
 
 Then just ask Claude about your course.
 
+### Using Codex or ChatGPT?
+
+The coaching works there too, because Codex and ChatGPT read the same skill format. A few extras are Claude-only: the interactive sliders and diagrams, the scheduled check-ins and the slash commands. Everything else (the method, the prove-it questions, the study plans and the reference packs) comes with it.
+
+**In Codex (CLI, IDE extension or app):**
+1. Download this project: click the green **Code** button above, then **Download ZIP**, and unzip it.
+2. Copy the folder `skills/engineering-study-coach` into your personal skills folder: `~/.agents/skills/` (create it if it isn't there).
+3. Restart Codex, then type `$` or `/skills` to find **engineering-study-coach**, or just ask about your course.
+
+**In ChatGPT:**
+1. Open ChatGPT Work and type `@skill-creator`.
+2. Paste the contents of [`skills/engineering-study-coach/SKILL.md`](skills/engineering-study-coach/SKILL.md) and ask it to create the skill from that.
+3. Find it under **Skills** in the sidebar, then ask about your course.
+
 ---
 
 ## The method: how it teaches
