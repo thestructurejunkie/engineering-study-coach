@@ -57,6 +57,10 @@ Includes a full marine engineering reference pack and study guides based on free
 
 ## Install
 
+**Never used GitHub? Watch it first.** Pick Claude, ChatGPT or Codex and press Play. It walks you through every click.
+
+[![▶ Watch the 2-minute walkthrough](https://img.shields.io/badge/%E2%96%B6%20Watch%20the%202--minute%20walkthrough-1f6feb?style=for-the-badge)](https://claude.ai/artifact/3g5VrfBeKQTfcAHv6vvcug)
+
 **In the Claude app (desktop or web):**
 1. Go to **Plugins**, click **Add**, then **Add marketplace**.
 2. Enter: `thestructurejunkie/engineering-study-coach`
