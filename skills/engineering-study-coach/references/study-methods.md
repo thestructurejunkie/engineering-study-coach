@@ -13,7 +13,7 @@ Build every study plan from two sources: what the module says it covers, and wha
 6. **Mock papers.** Write new practice questions in the same style, length and mark weighting as the real paper. Never present them as the real exam.
 
 ## 2. Past papers: where to find them and how to use them
-- **MTU (including NMCI Cork):** past exam papers are on the MTU library site, signed in with the student's MTU login: https://library.cit.ie/supports/examination-papers. Other universities usually keep them in their library or virtual learning environment (Canvas, Moodle, Brightspace).
+- **MTU (including NMCI Cork):** past exam papers are on the MTU library site, signed in with the student's MTU login. Other universities usually keep them in their library or virtual learning environment (Canvas, Moodle, Brightspace).
 - Past papers belong to the university and are often restricted to its own students. **Never publish or share them.** The student downloads them with their own login and adds them to their **private Claude Project** (or uploads them in the chat). The coach then analyses them there.
 - Mark schemes and examiner reports, where available, are gold: they show exactly what earns marks.
 - Do past papers **timed, closed book, then mark them**. Every mistake goes into an error log: topic, what went wrong, the fix.

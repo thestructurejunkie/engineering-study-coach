@@ -33,13 +33,13 @@ Students lose study time the moment they leave the chat for YouTube or Google. S
 
 ## Websites and references
 
-- **Wärtsilä Encyclopedia of Marine and Energy Technology**: wartsila.com/encyclopedia. Thousands of marine terms explained by an engine maker.
-- **Marine Insight**: marineinsight.com. Articles on ship machinery and systems.
-- **The Engineering ToolBox**: engineeringtoolbox.com. Tables for steam, materials, fluids, units.
-- **HyperPhysics**: hyperphysics.phy-astr.gsu.edu. Concept maps for physics.
-- **All About Circuits**: allaboutcircuits.com. Free electrical and electronics textbook.
-- **Paul's Online Math Notes**: tutorial.math.lamar.edu. Clear calculus and algebra notes.
-- **MIT OpenCourseWare**: ocw.mit.edu. See `mit-ocw/` in this pack.
+- **Wärtsilä Encyclopedia of Marine and Energy Technology**: Thousands of marine terms explained by an engine maker.
+- **Marine Insight**: Articles on ship machinery and systems.
+- **The Engineering ToolBox**: Tables for steam, materials, fluids, units.
+- **HyperPhysics**: Concept maps for physics.
+- **All About Circuits**: Free electrical and electronics textbook.
+- **Paul's Online Math Notes**: Clear calculus and algebra notes.
+- **MIT OpenCourseWare**: See `mit-ocw/` in this pack.
 
 ## Tools and apps
 

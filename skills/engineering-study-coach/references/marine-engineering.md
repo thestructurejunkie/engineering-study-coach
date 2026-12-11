@@ -6,7 +6,7 @@ Use this file when the student studies marine engineering. It maps the course to
 - 4 years: years 1 and 2 at the National Maritime College of Ireland (Ringaskiddy, Cork), year 3 at sea on a commercial ship (cadetship with training record book), then the final college year.
 - Sea time counts toward the Irish Department of Transport Certificate of Competency (CoC): Officer of the Watch, then Second Engineer, then Chief Engineer.
 - A Level 8 BEng (Honours) top-up year exists for graduates.
-- Source: https://www.mtu.ie/courses/mt764/ and the MTU module catalogue https://mtu.akarisoftware.com
+- Source: the MTU course page for MT764 and the MTU module catalogue.
 
 ### Year 1 subjects (as published by MTU)
 | Subject | Known module codes | Core topics to coach |
@@ -31,13 +31,13 @@ Link to these; do not copy their content. MIT OpenCourseWare material is shared 
 
 | Topic | Source | Level |
 |---|---|---|
-| Thermodynamics and hydrostatics | MITx 2.005.1x Thermal-Fluids Engineering 1 (free to audit): https://learn.mit.edu/courses/course-v1:MITxT+2.005.1x | Year 1 to 2 |
-| Thermodynamic cycles, engines, gas turbines | MIT OCW 16.050 Thermal Energy: https://ocw.mit.edu/courses/16-050-thermal-energy-fall-2002/ | Year 1 to 2 |
-| Heat transfer | MIT OCW 2.051 Introduction to Heat Transfer: https://ocw.mit.edu/courses/mechanical-engineering/2-051-introduction-to-heat-transfer-fall-2015/syllabus | Year 2 |
-| Ship stability, hydrostatics, hull strength | MIT OCW 2.700 Principles of Naval Architecture: https://ocw.mit.edu/courses/2-700-principles-of-naval-architecture-fall-2014 | Year 2 to 3 |
-| Ship design, seakeeping | MIT OCW 2.019 Design of Ocean Systems: https://ocw.mit.edu/courses/2-019-design-of-ocean-systems-spring-2011/ | Year 3+ |
-| Marine propulsion and power plants | MIT OCW 2.611 Marine Power and Propulsion: https://ocw.mit.edu/courses/2-611-marine-power-and-propulsion-fall-2006/resources/ | Advanced |
-| Marine fluid mechanics | MIT 13.021 Marine Hydrodynamics (archived): https://dspace.mit.edu/handle/1721.1/36351 | Advanced |
+| Thermodynamics and hydrostatics | MITx 2.005.1x Thermal-Fluids Engineering 1 (free to audit) | Year 1 to 2 |
+| Thermodynamic cycles, engines, gas turbines | MIT OCW 16.050 Thermal Energy | Year 1 to 2 |
+| Heat transfer | MIT OCW 2.051 Introduction to Heat Transfer | Year 2 |
+| Ship stability, hydrostatics, hull strength | MIT OCW 2.700 Principles of Naval Architecture | Year 2 to 3 |
+| Ship design, seakeeping | MIT OCW 2.019 Design of Ocean Systems | Year 3+ |
+| Marine propulsion and power plants | MIT OCW 2.611 Marine Power and Propulsion | Advanced |
+| Marine fluid mechanics | MIT 13.021 Marine Hydrodynamics (archived) | Advanced |
 
 ## Standard textbooks (named on MIT course pages)
 - Lewis (ed.), Principles of Naval Architecture, SNAME

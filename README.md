@@ -244,6 +244,38 @@ Add your own lecture notes, module handbooks and textbooks to a **private Claude
 - Created by **The Structure Junkie**: the coaching method, visual and interactive approach, industry maps and course map.
 - `references/mit-ocw/` is based on MIT OpenCourseWare materials (https://ocw.mit.edu). MIT does not endorse this plugin.
 - Textbooks are named for reference only. No copyrighted textbook or university lecture content is included.
-- Licence: **CC BY-NC-SA 4.0**. Free to use, share and adapt for non-commercial purposes, with credit, under the same licence. See [LICENSE](LICENSE).
+- Licence: **CC BY-NC-SA 4.0**. Free to use, share and adapt for non-commercial purposes, with credit, under the same licence. Full legal code: [creativecommons.org/licenses/by-nc-sa/4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode)
+
+## Course links
+The coach names these courses and resources. Here are the links.
+
+**MIT OpenCourseWare and MITx (free)**
+- [MIT OCW 16.050 Thermal Energy](https://ocw.mit.edu/courses/16-050-thermal-energy-fall-2002/): thermodynamics, engine cycles, steam plant
+- [MIT OCW 2.051 Introduction to Heat Transfer](https://ocw.mit.edu/courses/mechanical-engineering/2-051-introduction-to-heat-transfer-fall-2015/syllabus)
+- [MIT OCW 2.700 Principles of Naval Architecture](https://ocw.mit.edu/courses/2-700-principles-of-naval-architecture-fall-2014): ship stability, hydrostatics, hull strength
+- [MIT OCW 2.019 Design of Ocean Systems](https://ocw.mit.edu/courses/2-019-design-of-ocean-systems-spring-2011/)
+- [MIT OCW 2.611 Marine Power and Propulsion](https://ocw.mit.edu/courses/2-611-marine-power-and-propulsion-fall-2006/resources/)
+- [MIT 13.021 Marine Hydrodynamics (archived)](https://dspace.mit.edu/handle/1721.1/36351)
+- [MITx 2.005.1x Thermal-Fluids Engineering 1](https://learn.mit.edu/courses/course-v1:MITxT+2.005.1x) (free to audit)
+
+**Reference sites**
+- [Wärtsilä Encyclopedia of Marine and Energy Technology](https://www.wartsila.com/encyclopedia)
+- [Marine Insight](https://www.marineinsight.com)
+- [The Engineering ToolBox](https://www.engineeringtoolbox.com)
+- [HyperPhysics](http://hyperphysics.phy-astr.gsu.edu)
+- [All About Circuits](https://www.allaboutcircuits.com)
+- [Paul's Online Math Notes](https://tutorial.math.lamar.edu)
+
+**MTU / NMCI (Cork)**
+- [MT764 BEng in Marine Engineering](https://www.mtu.ie/courses/mt764/) · [MTU module catalogue](https://mtu.akarisoftware.com) · [MTU past exam papers](https://library.cit.ie/supports/examination-papers) (MTU login needed)
+
+## Privacy
+Engineering Study Coach contains only instructions and reference text that tell Claude how to coach. It has no code that runs on its own, no connectors and no outside services.
+
+- **Data it collects:** none. It doesn't collect, store, sell or send personal data, and The Structure Junkie receives nothing from people who use it.
+- **Your conversations:** handled by Anthropic under [Anthropic's privacy policy](https://www.anthropic.com/legal/privacy). The coach doesn't send anything anywhere else.
+- **Check-ins:** if you ask for study check-ins, the coach creates a scheduled task in your own Claude account, only with your yes. You can change or delete it any time.
+- **Age:** made for university and college students aged 18 and over.
+- **Questions:** [info@thestructurejunkie.com](mailto:info@thestructurejunkie.com)
 
 Want a coach like this for your own subject, team or students? [The Structure Junkie](https://thestructurejunkie.com) builds custom Claude skills.

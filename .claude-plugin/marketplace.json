@@ -2,9 +2,7 @@
   "name": "structure-junkie",
   "description": "Free Claude plugins by The Structure Junkie: study coaches and organisation tools.",
   "owner": {
-    "name": "The Structure Junkie",
-    "email": "info@thestructurejunkie.com",
-    "url": "https://thestructurejunkie.com"
+    "name": "The Structure Junkie"
   },
   "plugins": [
     {

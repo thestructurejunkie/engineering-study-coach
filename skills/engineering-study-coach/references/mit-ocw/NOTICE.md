@@ -1,11 +1,11 @@
 # Licence notice for this folder
 
-The study guides in this folder are based on course materials from MIT OpenCourseWare (https://ocw.mit.edu), Massachusetts Institute of Technology.
+The study guides in this folder are based on course materials from MIT OpenCourseWare, Massachusetts Institute of Technology.
 
-MIT OpenCourseWare materials are licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International licence (CC BY-NC-SA 4.0): https://creativecommons.org/licenses/by-nc-sa/4.0/
+MIT OpenCourseWare materials are licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International licence (CC BY-NC-SA 4.0).
 
 In line with that licence, everything in this folder (`references/mit-ocw/`) is shared under the same CC BY-NC-SA 4.0 licence:
-- **Attribution:** each guide names the MIT course, its instructors and links to the original.
+- **Attribution:** each guide names the MIT course and its instructors. The links to the original course pages are on this plugin's GitHub page.
 - **Non-commercial:** this folder may not be used for commercial purposes.
 - **Share-alike:** if you adapt this folder, share your version under the same licence.
 

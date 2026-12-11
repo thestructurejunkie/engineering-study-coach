@@ -7,17 +7,17 @@ How the coach uses this guide: match the student's topic to a section, teach wit
 ---
 
 ## 1. Thermodynamics and engine cycles
-**Source:** 16.050 Thermal Energy, Fall 2002. Instructor: Prof. Zoltan Spakovszky. MIT OpenCourseWare, https://ocw.mit.edu/courses/16-050-thermal-energy-fall-2002/ (CC BY-NC-SA).
+**Source:** 16.050 Thermal Energy, Fall 2002. Instructor: Prof. Zoltan Spakovszky. MIT OpenCourseWare (CC BY-NC-SA).
 **Supports:** Introduction to Thermodynamics (year 1), marine diesel engines and steam plant (later years).
 
-| Part | Topic | Link |
+| Part | Topic | Where to find it |
 |---|---|---|
-| 0 | Review of basic thermodynamics | https://ocw.mit.edu/courses/16-050-thermal-energy-fall-2002/resources/02_part0/ |
-| 1a, 1b | The second law of thermodynamics | https://ocw.mit.edu/courses/16-050-thermal-energy-fall-2002/resources/04_part1b/ |
-| 1c | Applications of the second law | https://ocw.mit.edu/courses/16-050-thermal-energy-fall-2002/resources/05_part1c/ |
-| 2a | Gas power and propulsion cycles | https://ocw.mit.edu/courses/16-050-thermal-energy-fall-2002/resources/07_part2a/ |
-| 2b | Vapour power cycles (steam) | https://ocw.mit.edu/courses/16-050-thermal-energy-fall-2002/resources/08_part2b/ |
-| 3 | Fundamentals of heat transfer, heat exchangers | https://ocw.mit.edu/courses/16-050-thermal-energy-fall-2002/resources/10_part3/ |
+| 0 | Review of basic thermodynamics | 16.050 course resources |
+| 1a, 1b | The second law of thermodynamics | 16.050 course resources |
+| 1c | Applications of the second law | 16.050 course resources |
+| 2a | Gas power and propulsion cycles | 16.050 course resources |
+| 2b | Vapour power cycles (steam) | 16.050 course resources |
+| 3 | Fundamentals of heat transfer, heat exchangers | 16.050 course resources |
 
 **Key ideas and formulas**
 - First law, closed system: Q − W = ΔU (heat in minus work out equals change in internal energy).
@@ -31,7 +31,7 @@ How the coach uses this guide: match the student's topic to a section, teach wit
 ---
 
 ## 2. Heat transfer
-**Source:** 2.051 Introduction to Heat Transfer, Fall 2015. MIT OpenCourseWare, https://ocw.mit.edu/courses/mechanical-engineering/2-051-introduction-to-heat-transfer-fall-2015/syllabus (CC BY-NC-SA). Also part 3 of 16.050 above.
+**Source:** 2.051 Introduction to Heat Transfer, Fall 2015. MIT OpenCourseWare (CC BY-NC-SA). Also part 3 of 16.050 above.
 **Supports:** Thermodynamics and physics (year 1), heat exchangers and auxiliary machinery (year 2).
 
 **Key ideas and formulas**
@@ -44,7 +44,7 @@ How the coach uses this guide: match the student's topic to a section, teach wit
 ---
 
 ## 3. Naval architecture: stability and hydrostatics
-**Source:** 2.700 Principles of Naval Architecture, Fall 2014. Instructors: Prof. Joel Harbour and Prof. Themistoklis Sapsis. MIT OpenCourseWare, https://ocw.mit.edu/courses/2-700-principles-of-naval-architecture-fall-2014 (CC BY-NC-SA). Calendar: https://ocw.mit.edu/courses/2-700-principles-of-naval-architecture-fall-2014/pages/calendar/ · Readings: https://ocw.mit.edu/courses/2-700-principles-of-naval-architecture-fall-2014/pages/readings/
+**Source:** 2.700 Principles of Naval Architecture, Fall 2014. Instructors: Prof. Joel Harbour and Prof. Themistoklis Sapsis. MIT OpenCourseWare (CC BY-NC-SA). Calendar · Readings
 **Covers:** ship geometry, hydrostatics, curves of form, intact and damage stability, hull strength, ship resistance.
 **Supports:** Physics (hydrostatics, year 1), ship construction and stability (later years).
 
@@ -61,7 +61,7 @@ How the coach uses this guide: match the student's topic to a section, teach wit
 ---
 
 ## 4. Marine power and propulsion
-**Source:** 2.611 Marine Power and Propulsion, Fall 2006 (graduate). Instructors: Prof. David Burke and Prof. Michael Triantafyllou. MIT OpenCourseWare, https://ocw.mit.edu/courses/2-611-marine-power-and-propulsion-fall-2006/resources/ (CC BY-NC-SA).
+**Source:** 2.611 Marine Power and Propulsion, Fall 2006 (graduate). Instructors: Prof. David Burke and Prof. Michael Triantafyllou. MIT OpenCourseWare (CC BY-NC-SA).
 **Lecture topics:** ship resistance and propulsion, actuator disk theory, propeller testing, propeller design (KT and KQ), cavitation, waterjets, first law and thermodynamics summary.
 **Supports:** later-year propulsion modules. Use for stretch learning only in year 1.
 
@@ -76,11 +76,11 @@ How the coach uses this guide: match the student's topic to a section, teach wit
 ---
 
 ## 5. Design of ocean systems (stretch)
-**Source:** 2.019 Design of Ocean Systems, Spring 2011. Instructors: Prof. Chryssostomos Chryssostomidis and Prof. Yuming Liu. MIT OpenCourseWare, https://ocw.mit.edu/courses/2-019-design-of-ocean-systems-spring-2011/ (CC BY-NC-SA).
+**Source:** 2.019 Design of Ocean Systems, Spring 2011. Instructors: Prof. Chryssostomos Chryssostomidis and Prof. Yuming Liu. MIT OpenCourseWare (CC BY-NC-SA).
 **Covers:** design tools in naval architecture and marine engineering, design trade-offs, seakeeping.
 **Supports:** final-year design projects. Stretch reading only.
 
 ---
 
 ## Free online course (not CC licensed, link only)
-- MITx 2.005.1x Thermal-Fluids Engineering 1: thermodynamics and hydrostatics, free to audit: https://learn.mit.edu/courses/course-v1:MITxT+2.005.1x
+- MITx 2.005.1x Thermal-Fluids Engineering 1: thermodynamics and hydrostatics, free to audit

@@ -1,15 +1,13 @@
 {
   "name": "engineering-study-coach",
   "displayName": "Engineering Study Coach",
-  "version": "2.14.2",
+  "version": "2.14.3",
   "description": "A study coach for engineering students who struggle with being lectured, not with engineering. Starts with the machine, not the textbook: real-machine diagrams, interactive visuals, prove-it questions, deadline radar, study schedules, past-paper analysis and exam prep. Never does the thinking for you. Includes a marine engineering reference pack.",
   "author": {
     "name": "The Structure Junkie",
-    "email": "info@thestructurejunkie.com",
     "url": "https://thestructurejunkie.com"
   },
   "homepage": "https://github.com/thestructurejunkie/engineering-study-coach",
-  "repository": "https://github.com/thestructurejunkie/engineering-study-coach",
   "keywords": [
     "education",
     "engineering",
@@ -30,8 +28,5 @@
     "neurodivergent"
   ],
   "license": "CC-BY-NC-SA-4.0",
-  "icon": "./.claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://github.com/thestructurejunkie/engineering-study-coach/blob/main/PRIVACY.md",
-  "supportUrl": "https://github.com/thestructurejunkie/engineering-study-coach/issues",
-  "documentationUrl": "https://github.com/thestructurejunkie/engineering-study-coach#readme"
+  "icon": "./.claude-plugin/icon.png"
 }
