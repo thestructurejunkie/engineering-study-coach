@@ -78,7 +78,9 @@ The coaching works there too, because Codex and ChatGPT read the same skill form
 2. Copy the folder `skills/engineering-study-coach` into your personal skills folder: `~/.agents/skills/` (create it if it isn't there).
 3. Restart Codex, then type `$` or `/skills` to find **engineering-study-coach**, or just ask about your course.
 
-**In ChatGPT:**
+**In ChatGPT (coaching instructions only):**
+This route gives you the method and the prompts, but not the extra files: the marine engineering reference pack, the study guides and the templates. For the full version, use Claude or Codex.
+
 1. Open ChatGPT Work and type `@skill-creator`.
 2. Paste the contents of [`skills/engineering-study-coach/SKILL.md`](skills/engineering-study-coach/SKILL.md) and ask it to create the skill from that.
 3. Find it under **Skills** in the sidebar, then ask about your course.
