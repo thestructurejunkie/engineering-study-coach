@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "engineering-study-coach",
-      "source": "./",
+      "source": "./plugins/engineering-study-coach",
       "description": "A study coach for engineering students who struggle with being lectured, not with engineering. Starts with the machine, not the textbook. Includes a marine engineering reference pack.",
       "category": "education",
       "tags": [

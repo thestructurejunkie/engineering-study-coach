@@ -1,11 +1,10 @@
 {
   "name": "engineering-study-coach",
   "displayName": "Engineering Study Coach",
-  "version": "2.14.3",
+  "version": "2.15.0",
   "description": "A study coach for engineering students who struggle with being lectured, not with engineering. Starts with the machine, not the textbook: real-machine diagrams, interactive visuals, prove-it questions, deadline radar, study schedules, past-paper analysis and exam prep. Never does the thinking for you. Includes a marine engineering reference pack.",
   "author": {
-    "name": "The Structure Junkie",
-    "url": "https://thestructurejunkie.com"
+    "name": "The Structure Junkie"
   },
   "homepage": "https://github.com/thestructurejunkie/engineering-study-coach",
   "keywords": [

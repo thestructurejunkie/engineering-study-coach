@@ -27,7 +27,7 @@ Module codes are from the MTU catalogue for the shared first-year modules (the M
 Marine diesel engines (2- and 4-stroke, turbocharging), steam plant and boilers, auxiliary machinery (purifiers, compressors, heat exchangers, refrigeration), fluid mechanics, heat transfer, materials and corrosion, ship construction and stability, control and instrumentation, marine electrical power, maritime law and safety (SOLAS, MARPOL, STCW).
 
 ## Free sources to point students to
-Link to these; do not copy their content. MIT OpenCourseWare material is shared under a Creative Commons BY-NC-SA licence.
+Point students to these by name; do not copy their content. MIT OpenCourseWare material is shared under a Creative Commons BY-NC-SA licence.
 
 | Topic | Source | Level |
 |---|---|---|
