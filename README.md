@@ -60,6 +60,10 @@ Includes a full marine engineering reference pack and study guides based on free
 
 ## Install
 
+**Easiest: one click.** It's in the official Claude directory.
+
+[![Get it in the Claude directory](https://img.shields.io/badge/Get%20it%20in%20the%20Claude%20directory-D97757?style=for-the-badge)](https://claude.ai/customize/plugins/id/86ec27a1-7b70-48be-bbce-1ccb05dc07ba%40anthropic-plugin-directory?via=directory)
+
 **Never used GitHub? Watch it first.** Pick Claude, ChatGPT or Codex and press Play. It walks you through every click.
 
 [![▶ Watch the 2-minute walkthrough](https://img.shields.io/badge/%E2%96%B6%20Watch%20the%202--minute%20walkthrough-1f6feb?style=for-the-badge)](https://claude.ai/artifact/3g5VrfBeKQTfcAHv6vvcug)
