@@ -1,13 +1,13 @@
 # MIT OpenCourseWare study guide for marine engineering students
 
-Licence: CC BY-NC-SA 4.0. Based on MIT OpenCourseWare materials, see NOTICE.md in this folder. Each section credits the original course and links to it. Formulas are standard engineering relationships; explanations are written for this skill.
+Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0. Based on MIT OpenCourseWare materials, see NOTICE.md in this folder. Each section credits the original course and links to it. Formulas are standard engineering relationships; explanations are written for this skill.
 
 How the coach uses this guide: match the student's topic to a section, teach with the key ideas and formulas below (diagram first, then interactive visual), and send the student to the linked MIT section when they want to go deeper.
 
 ---
 
 ## 1. Thermodynamics and engine cycles
-**Source:** 16.050 Thermal Energy, Fall 2002. Instructor: Prof. Zoltan Spakovszky. MIT OpenCourseWare (CC BY-NC-SA).
+**Source:** 16.050 Thermal Energy, Fall 2002. Instructor: Prof. Zoltan Spakovszky. MIT OpenCourseWare (Creative Commons Attribution-NonCommercial-ShareAlike).
 **Supports:** Introduction to Thermodynamics (year 1), marine diesel engines and steam plant (later years).
 
 | Part | Topic | Where to find it |
@@ -31,7 +31,7 @@ How the coach uses this guide: match the student's topic to a section, teach wit
 ---
 
 ## 2. Heat transfer
-**Source:** 2.051 Introduction to Heat Transfer, Fall 2015. MIT OpenCourseWare (CC BY-NC-SA). Also part 3 of 16.050 above.
+**Source:** 2.051 Introduction to Heat Transfer, Fall 2015. MIT OpenCourseWare (Creative Commons Attribution-NonCommercial-ShareAlike). Also part 3 of 16.050 above.
 **Supports:** Thermodynamics and physics (year 1), heat exchangers and auxiliary machinery (year 2).
 
 **Key ideas and formulas**
@@ -44,7 +44,7 @@ How the coach uses this guide: match the student's topic to a section, teach wit
 ---
 
 ## 3. Naval architecture: stability and hydrostatics
-**Source:** 2.700 Principles of Naval Architecture, Fall 2014. Instructors: Prof. Joel Harbour and Prof. Themistoklis Sapsis. MIT OpenCourseWare (CC BY-NC-SA). Calendar · Readings
+**Source:** 2.700 Principles of Naval Architecture, Fall 2014. Instructors: Prof. Joel Harbour and Prof. Themistoklis Sapsis. MIT OpenCourseWare (Creative Commons Attribution-NonCommercial-ShareAlike). Calendar · Readings
 **Covers:** ship geometry, hydrostatics, curves of form, intact and damage stability, hull strength, ship resistance.
 **Supports:** Physics (hydrostatics, year 1), ship construction and stability (later years).
 
@@ -61,7 +61,7 @@ How the coach uses this guide: match the student's topic to a section, teach wit
 ---
 
 ## 4. Marine power and propulsion
-**Source:** 2.611 Marine Power and Propulsion, Fall 2006 (graduate). Instructors: Prof. David Burke and Prof. Michael Triantafyllou. MIT OpenCourseWare (CC BY-NC-SA).
+**Source:** 2.611 Marine Power and Propulsion, Fall 2006 (graduate). Instructors: Prof. David Burke and Prof. Michael Triantafyllou. MIT OpenCourseWare (Creative Commons Attribution-NonCommercial-ShareAlike).
 **Lecture topics:** ship resistance and propulsion, actuator disk theory, propeller testing, propeller design (KT and KQ), cavitation, waterjets, first law and thermodynamics summary.
 **Supports:** later-year propulsion modules. Use for stretch learning only in year 1.
 
@@ -76,7 +76,7 @@ How the coach uses this guide: match the student's topic to a section, teach wit
 ---
 
 ## 5. Design of ocean systems (stretch)
-**Source:** 2.019 Design of Ocean Systems, Spring 2011. Instructors: Prof. Chryssostomos Chryssostomidis and Prof. Yuming Liu. MIT OpenCourseWare (CC BY-NC-SA).
+**Source:** 2.019 Design of Ocean Systems, Spring 2011. Instructors: Prof. Chryssostomos Chryssostomidis and Prof. Yuming Liu. MIT OpenCourseWare (Creative Commons Attribution-NonCommercial-ShareAlike).
 **Covers:** design tools in naval architecture and marine engineering, design trade-offs, seakeeping.
 **Supports:** final-year design projects. Stretch reading only.
 

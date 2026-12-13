@@ -20,4 +20,4 @@ First and second year engineering students in any branch, with a marine engineer
 ## Privacy
 The coach is instructions and reference text only. It collects no personal data and sends nothing to any outside service. Check-ins are scheduled in the student's own Claude account, only with their yes. Made for university and college students aged 18 and over.
 
-Made by The Structure Junkie. Shared under CC BY-NC-SA 4.0.
+Made by The Structure Junkie. Shared under Creative Commons Attribution-NonCommercial-ShareAlike 4.0.
