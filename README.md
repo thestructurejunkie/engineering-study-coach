@@ -6,6 +6,8 @@
 
 Made by [The Structure Junkie](https://thestructurejunkie.com). Free. Works in the Claude app and Claude Code.
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Z8Z716KI87)
+
 ---
 
 ## Why it works when tutoring didn't
