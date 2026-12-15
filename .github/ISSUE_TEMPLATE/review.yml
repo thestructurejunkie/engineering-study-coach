@@ -1,0 +1,62 @@
+name: Leave a review
+description: Tell me how the Engineering Study Coach worked for you. Two minutes, and honest beats nice.
+title: "Review: "
+labels: ["review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for trying the coach. What helped, what didn't and what you used it for are all useful. Your review is public on this page.
+  - type: dropdown
+    id: rating
+    attributes:
+      label: How many stars would you give it?
+      options:
+        - "★★★★★ 5: it worked"
+        - "★★★★☆ 4"
+        - "★★★☆☆ 3"
+        - "★★☆☆☆ 2"
+        - "★☆☆☆☆ 1: didn't work for me"
+    validations:
+      required: true
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who are you?
+      options:
+        - Student
+        - Parent
+        - Tutor or lecturer
+        - Someone else
+    validations:
+      required: true
+  - type: dropdown
+    id: app
+    attributes:
+      label: Where did you use it?
+      multiple: true
+      options:
+        - Claude app
+        - Claude Code
+        - ChatGPT
+        - Codex
+  - type: input
+    id: course
+    attributes:
+      label: Which course or module?
+      placeholder: "e.g. first year thermodynamics, marine engineering"
+  - type: textarea
+    id: helped
+    attributes:
+      label: What helped?
+  - type: textarea
+    id: better
+    attributes:
+      label: What didn't, or what would make it better?
+  - type: checkboxes
+    id: quote
+    attributes:
+      label: Can I quote you?
+      options:
+        - label: Yes, you can quote this review, with my GitHub name, on your website and social media.
+          required: false

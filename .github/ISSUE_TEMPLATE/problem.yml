@@ -1,0 +1,29 @@
+name: Something didn't work
+description: Installing it, a check-in that didn't arrive, a wrong answer, or anything else that got in your way.
+title: "Problem: "
+labels: ["help wanted"]
+body:
+  - type: dropdown
+    id: app
+    attributes:
+      label: Where were you using it?
+      options:
+        - Claude app
+        - Claude Code
+        - ChatGPT
+        - Codex
+    validations:
+      required: true
+  - type: textarea
+    id: asked
+    attributes:
+      label: What did you do or ask for?
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened instead?
+      description: An error message or a screenshot helps.
+    validations:
+      required: true

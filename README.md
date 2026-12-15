@@ -8,6 +8,8 @@ Made by [The Structure Junkie](https://thestructurejunkie.com). Free. Works in t
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Z8Z716KI87)
 
+[![Leave a review](https://img.shields.io/badge/%E2%98%85%20Leave%20a%20review-2da44e?style=for-the-badge)](https://github.com/thestructurejunkie/engineering-study-coach/issues/new?template=review.yml)
+
 ---
 
 ## Why it works when tutoring didn't
@@ -276,6 +278,13 @@ The coach names these courses and resources. Here are the links.
 **MTU / NMCI (Cork)**
 - [MT764 BEng in Marine Engineering](https://www.mtu.ie/courses/mt764/) · [MTU module catalogue](https://mtu.akarisoftware.com) · [MTU past exam papers](https://library.cit.ie/supports/examination-papers) (MTU login needed)
 
+## Tell me how it went
+
+- **Star this repo** (top right of the page) if it helped. It's how other students find it.
+- **[Leave a review](https://github.com/thestructurejunkie/engineering-study-coach/issues/new?template=review.yml):** two minutes, a star rating, and a box to tick if I may quote you.
+- **[Share how it went](https://github.com/thestructurejunkie/engineering-study-coach/discussions/categories/show-and-tell):** passed the exam, finally got thermodynamics, built a study streak? Tell everyone in Discussions.
+- **[Ask a question](https://github.com/thestructurejunkie/engineering-study-coach/discussions/categories/q-a)** or **[tell me something didn't work](https://github.com/thestructurejunkie/engineering-study-coach/issues/new?template=problem.yml)**.
+
 ## Privacy
 Engineering Study Coach contains only instructions and reference text that tell Claude how to coach. It has no code that runs on its own, no connectors and no outside services.
 
@@ -283,6 +292,7 @@ Engineering Study Coach contains only instructions and reference text that tell 
 - **Your conversations:** handled by Anthropic under [Anthropic's privacy policy](https://www.anthropic.com/legal/privacy). The coach doesn't send anything anywhere else.
 - **Check-ins:** if you ask for study check-ins, the coach creates a scheduled task in your own Claude account, only with your yes. You can change or delete it any time.
 - **Age:** made for university and college students aged 18 and over.
+- **Reviews and Discussions:** anything you post on this page is public, under GitHub's own terms.
 - **Questions:** [info@thestructurejunkie.com](mailto:info@thestructurejunkie.com)
 
 Want a coach like this for your own subject, team or students? [The Structure Junkie](https://thestructurejunkie.com) builds custom Claude skills.
